@@ -1,0 +1,34 @@
+body{
+  margin: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: 'Roboto', 'sans-serif';
+  font-style: normal;
+  line-height: 120%;
+
+  padding-block: 15px;
+}
+
+span {
+  line-height: 120%;
+}
+
+p {
+  margin: 0;
+}
+
+h3 {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+}
